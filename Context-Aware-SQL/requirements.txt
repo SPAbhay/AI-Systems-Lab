@@ -1,0 +1,5 @@
+ollama
+sqlglot
+fastapi
+uvicorn
+python-dotenv
